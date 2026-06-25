@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "188718499853",
+    "project_id": "marketplace-flutter-6c4ee",
+    "storage_bucket": "marketplace-flutter-6c4ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188718499853:android:a7da9de04f555fda49ed44",
+        "android_client_info": {
+          "package_name": "com.example.marketplace1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIRpCLYj-uGXk2GC30KHRAcJ_qI9O8ri4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
